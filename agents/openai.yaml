@@ -1,0 +1,4 @@
+interface:
+  display_name: "XXD Panel 502"
+  short_description: "点阵抖线手账：把照片主体和物件画在暖白微点阵底上，用钝笔抖线、微错位平涂与随手记做成日常手账"
+  default_prompt: "Use $xxd-panel-502 to turn my photo into Dot-Grid Wobbly Journal artwork."

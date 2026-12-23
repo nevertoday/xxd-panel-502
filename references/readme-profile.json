@@ -1,0 +1,129 @@
+{
+  "skill_description": "XXD Panel 502｜Dot-Grid Wobbly Journal: keeps the photo and redraws its subject and objects as a naive journal illustration on warm off-white faint dot-grid ground. Flat shorthand shapes and playful symbols use blunt wobbly crooked outlines, limited off-register flat fills and knocked-out patches, with fills pulling off the lines so art and text interlock. Photo hues stay high-key, muted and analogous with tiny vivid dots. A diagonal layout sits low opposite a fresh upper-left knocked-out mark, a concrete title beneath and a casual right-side jotting free of musings, same brush, any language (Chinese in simplified characters), with margins and a right hairline. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-502 or asks for a dot-grid journal, wobbly off-register drawing or notebook art from a photo.",
+  "short_description": "点阵抖线手账：把照片主体和物件画在暖白微点阵底上，用钝笔抖线、微错位平涂与随手记做成日常手账",
+  "zh-CN": {
+    "name": "点阵抖线手账",
+    "tagline": "把照片主体和物件画在暖白微点阵底上，用钝笔抖线、微错位平涂与随手记做成手账。",
+    "look": "上半留着原照片的真实摄影风貌，照片里的主体、物件和现场光影都保持原样。下半换成暖白微点阵底色上的拙稚手账插画，把照片里的主体与物件提炼成扁平简笔大形与趣味符号；画法采用钝笔抖线、限色平涂、微错位填色与色块反白，轮廓微微倾斜，填色从线边略微离出透出底色，让图与字错落穿插。色相跟着照片走，锁定在高调含灰的柔调里，以弱对比的邻近色为主，只在零星几处点亮高纯色，整体洁净通透、温暖松弛又俏皮。构图沿对角线展开，主体重心压在偏低的位置，借对角字块取得非对称均衡；下半的图文与留白大致相当，周围留出页边距、不碰画边，右边只留极窄一线，空白处不添装饰，左上角配每张另起的反白标记，下方写取自照片具体物件、动作或地点的标题，右侧主体旁加随手记、不写感悟，文字不限语种、用到中文时用简体，字与画出自同支笔，透出天真自在的日常手账味道。",
+    "traits": [
+      "暖白微点阵底色",
+      "钝笔抖线与微错位平涂",
+      "扁平简笔与趣味符号",
+      "高调含灰柔调邻近色",
+      "对角构图与页边留白",
+      "反白标记与同笔随手记"
+    ],
+    "good": [
+      "带几件小物件或简单动作的日常片段：桌上早餐托盘、筷子挑起汤面、手里拎着装满蔬果的网兜",
+      "姿态轻松、周围有花草或小物衬托的人与宠物：捧着盆栽微笑的人、趴在毯子上的黑猫、草坡上晒太阳的小狗",
+      "轮廓好认的器物、植物与街头物件：花纹茶壶里的绿植、停在石墙边的自行车、窗台上的面包与咖啡杯",
+      "色彩柔和、能一眼认出具体景物的户外与旅行小景：花枝下的小动物、有木屋和奶牛的山谷草地、安静的临街窗台"
+    ],
+    "poor": [
+      "细节繁密、元件又多又碎或挤满人群的复杂画面，概括成扁平简笔大形与符号后会丢掉看点",
+      "想保留暗黑深底、写实立体光影或强对比浓郁色彩的照片，下半锁定在暖白微点阵底与高调含灰柔调",
+      "想要规整硬边矢量线、严丝合缝不留透底、满版出血不留页边，或在空白处添花纹装饰的需求",
+      "想换规整印刷字、在随手记里写抒情感悟，或用到中文时写成繁体的需求"
+    ]
+  },
+  "en": {
+    "name": "Dot-Grid Wobbly Journal",
+    "tagline": "Turns your photo into a warm dot-grid journal page of blunt wobbly lines, off-register fills and jottings.",
+    "look": "The upper half keeps the photograph as it was taken, with its subject, objects and natural light intact. The lower half becomes a naive journal illustration on a warm off-white faint dot-grid ground, distilling the photo's subject and objects into flat shorthand shapes and playful symbols; blunt wobbly outlines, limited flat fills, off-register colouring and knocked-out patches leave contours slightly crooked and fills pulling off the lines to show the ground so drawing and lettering interlock. Hues follow the photo while staying in a high-key muted soft register of low-contrast analogous tones sparked by tiny vivid dots, giving a clean, airy, warm, relaxed and whimsical feel. Composed along a diagonal framework with visual weight anchored low and balanced asymmetrically by opposite text blocks, graphics and open space stay roughly equal across the lower half, with clear page margins all around, nothing touching the edges, only a hairline margin on the right and no decorations in empty space; a fresh knocked-out mark sits in the upper-left corner above a title drawn from a concrete object, action or place in the photo, paired with a casual journal jotting beside the subject on the right free of musings, written in any language—in simplified characters whenever Chinese is used—with the same brush as the drawing for an artless, unhurried everyday-journal look.",
+    "traits": [
+      "Warm off-white faint dot-grid ground",
+      "Blunt wobbly lines, off-register fills",
+      "Flat shorthand shapes and playful symbols",
+      "High-key muted analogous tones",
+      "Diagonal layout and clear page margins",
+      "Knocked-out mark and same-brush jottings"
+    ],
+    "good": [
+      "Everyday slices of life with a few objects or simple actions: a breakfast tray on a table, chopsticks lifting soup noodles, hands holding a mesh bag of produce",
+      "Relaxed portraits and pets with plants or simple props: a smiling person holding a potted plant, a black cat curled on a knit blanket, a dog resting on grass",
+      "Recognisable household objects, plants and street details: a pilea in a floral teapot, a cream bicycle by a stone wall, bread and coffee by a window",
+      "Softly lit outdoor and travel scenes with concrete features: blossoming branches, cows resting in an alpine meadow with a cabin, a quiet street corner"
+    ],
+    "poor": [
+      "Dense, intricate scenes or packed crowds whose appeal disappears once distilled into flat shorthand shapes and playful symbols",
+      "Requests to keep a dark moody ground, realistic shading or bold high-contrast tones, since the lower half stays on warm dot-grid paper in high-key muted soft colour",
+      "Requests for crisp straight vector lines, tight edge-to-edge fills, full-bleed framing without margins, or decorative extras in empty space",
+      "Requests for typeset fonts, reflective musings in the notes, or traditional Chinese characters when Chinese is used"
+    ]
+  },
+  "ja": {
+    "name": "ドット方眼の揺れ線手帳",
+    "tagline": "写真を暖かな白の微細ドット紙に描き直し、鈍い揺れ線とずれた平塗り、気ままなメモで日常手帳に仕立てます。",
+    "look": "上半分は元の写真のまま、写っている主体や物、自然な光を残します。下半分は暖かみのある白の微細なドット方眼地に描く素朴な手帳イラストとなり、写真の主体と小物を平らな簡筆の大きな形と遊び心のある記号へまとめ、鈍いペンの揺れ線、色数を絞った平塗り、わずかにずらした彩色と色面の白抜きで、輪郭を少し傾けながら塗りを線からわずかに離して下地をのぞかせ、絵と文字を軽やかに織り交ぜます。色合いは写真に沿いながら明るく灰みを帯びた柔らかな調子に抑え、対比の穏やかな隣り合う色を基調にところどころ鮮やかな色で小さなきらめきを添えて、澄んで軽やか、温かく肩の力の抜けた愛嬌のある印象にします。構図は対角線に沿って主体の重心を低めに置き、反対側の文字の塊で非対称に釣り合わせ、絵や文字と余白をほぼ同じ分量にして周囲に余白を残しつつ端には触れさせず、右側だけは細い隙間にとどめて空白には飾りを足さず、左上には毎回新しく起こす白抜きマークと写真の具体的な物・動き・場所から取った見出し、右側の主体の脇には感想を書かない気軽なメモを絵と同じペンで添え、言語は自由で中国語を使うときは簡体字とし、飾らない伸びやかな日常手帳の味わいに仕上げます。",
+    "traits": [
+      "暖かな白の微細ドット方眼地",
+      "鈍い揺れ線とずれた平塗り",
+      "平らな簡筆と遊び心の記号",
+      "明るく柔らかな灰みの近似色",
+      "対角構図と周囲の余白",
+      "白抜きマークと同じペンのメモ"
+    ],
+    "good": [
+      "身の回りの小物やちょっとした動作がある日常のひとこま：食卓の朝食トレイ、箸で持ち上げる汁麺、野菜の入った網袋を持つ手",
+      "くつろいだ雰囲気の人物やペット：鉢植えを抱えてほほえむ人、毛布の上の黒猫、草原で休む犬",
+      "輪郭が分かりやすい器や植物、街角の物：花柄のポットに植えた観葉植物、石壁の前の自転車、窓辺のパンとコーヒー",
+      "色合いが穏やかで具体的な景物がある戸外の風景：白い花の枝、小屋と牛のいる谷の草地、静かな街角の窓辺"
+    ],
+    "poor": [
+      "細かい部品がぎっしり並ぶ機械や人混みなど、簡筆の大きな形と記号へまとめると見どころが抜けてしまう写真",
+      "暗く重い背景、写実的な立体陰影、強いコントラストの色調を残したい場合（下半分は暖かな白の微細ドット地と柔らかな高調色で固定されます）",
+      "まっすぐ整ったベクター線、枠内をすき間なく塗る塗り方、余白のない裁ち落とし、空白への装飾模様を求める場合",
+      "整った活字フォント、感想めいた長い文章、中国語を使うときに繁体字にしたい場合"
+    ]
+  },
+  "ko": {
+    "name": "도트 바탕 흔들선 수첩",
+    "tagline": "사진을 따뜻한 흰 미세 도트 바탕에 옮겨 뭉툭한 흔들선, 살짝 어긋난 평칠과 손글씨 메모로 일상 수첩을 만듭니다.",
+    "look": "위쪽은 찍힌 그대로의 자연스러운 사진이라서, 담긴 주체와 사물, 현장의 빛이 원래 모습대로 남습니다. 아래쪽은 따뜻한 흰색의 미세 도트 바탕에 그리는 순박한 수첩 일러스트가 되어, 사진 속 주체와 사물을 납작한 간필의 큰 형태와 재치 있는 기호로 추리고, 뭉툭한 펜의 흔들리는 선, 색을 절제한 평칠, 살짝 어긋난 채색과 색면의 반전 여백을 써서 윤곽을 미세하게 기울이고 칠이 선에서 조금 떨어져 바탕이 비치게 해 그림과 글자가 자연스레 얽히게 합니다. 색상은 사진을 따르되 밝고 회기가 감도는 부드러운 톤으로 고정해 대비가 약한 인접색을 중심으로 드문드문 선명한 색점을 밝혀, 맑고 산뜻하며 따뜻하고 여유로우면서도 익살스러운 분위기를 냅니다. 구도는 대각선 흐름을 따라 주체의 무게중심을 아래쪽에 두고 맞은편 글자 덩어리로 비대칭 균형을 이루며, 아래쪽의 그림·글자와 여백을 비슷하게 유지해 둘레에 여백을 남기고 가장자리에 닿지 않게 하되 오른쪽만 아주 가느다란 틈을 두고 빈자리에는 장식을 더하지 않으며, 왼쪽 위에는 매번 새로 만드는 반전 표식과 사진 속 구체적인 사물·동작·장소에서 딴 제목을 올리고 오른쪽 주체 옆에는 감상을 쓰지 않는 가벼운 메모를 그림과 같은 펜으로 곁들여, 언어는 자유이고 중국어를 쓸 때는 간체자로 적어 꾸밈없고 편안한 일상 수첩의 정취를 완성합니다.",
+    "traits": [
+      "따뜻한 흰색 미세 도트 바탕",
+      "뭉툭한 흔들선과 어긋난 평칠",
+      "납작한 간필 형태와 재치 기호",
+      "밝고 부드러운 저대비 인접색",
+      "대각선 구도와 둘레 여백",
+      "반전 표식과 같은 펜 손글씨 메모"
+    ],
+    "good": [
+      "소품 몇 가지나 간단한 동작이 담긴 일상 장면: 식탁 위 아침 쟁반, 젓가락으로 건져 올린 국수, 채소 담은 그물 가방을 든 손",
+      "표정과 자세가 편안한 사람과 반려동물: 화분을 안고 웃는 사람, 담요 위 검은 고양이, 풀밭에 쉬고 있는 강아지",
+      "형태가 또렷한 소품, 식물과 거리 풍경: 꽃무늬 주전자 속 화초, 돌벽 앞 자전거, 창가의 빵과 커피잔",
+      "색감이 부드럽고 구체적인 대상이 있는 야외와 여행 풍경: 흰 꽃이 핀 가지, 오두막과 소가 있는 계곡 초원, 고요한 골목 창가"
+    ],
+    "poor": [
+      "부품이 촘촘한 정밀 기계나 인파가 가득한 장면처럼, 납작한 간필 형태와 기호로 간추리면 볼거리가 사라지는 사진",
+      "어둡고 무거운 배경, 사실적인 입체 명암, 강한 대비의 짙은 색감을 살리고 싶은 경우(아래쪽은 따뜻한 흰 미세 도트 바탕과 부드러운 밝은 톤으로 고정됩니다)",
+      "반듯하고 매끈한 벡터 선, 선 안을 빈틈없이 채운 칠, 여백 없이 끝까지 채운 구도, 빈칸 장식을 원하는 경우",
+      "정갈한 인쇄 활자, 감상적인 문구, 또는 중국어를 쓸 때 번체자로 적기를 원하는 경우"
+    ]
+  },
+  "ar": {
+    "name": "مفكرة نقطية بخط مهتز",
+    "tagline": "يحوّل صورتك إلى صفحة مفكرة دافئة بشبكة نقطية ناعمة، بخطوط عريضة مهتزة وتلوين مسطح مزاح وملاحظات عفوية.",
+    "look": "يبقى النصف العلوي الصورة الفوتوغرافية الحقيقية كما التُقطت، بما فيها من موضوع وأشياء وإضاءة طبيعية. ويتحوّل النصف السفلي إلى رسم مفكرة ساذج على أرضية بيضاء دافئة ذات شبكة نقطية باهتة، يستخلص موضوع الصورة وأشياءها في أشكال مسطحة مختزلة ورموز مرحة؛ ويُنفَّذ بخطوط محيطية عريضة مهتزة، وتعبئات مسطحة محدودة، وتلوين مزاح قليلاً، وبقع مفرّغة بالأبيض، فتبدو الحواف مائلة قليلاً وتبتعد التعبئة عن الخط لتكشف الأرضية فيتشابك الرسم مع الكتابة. تتبع الدرجات اللونية الصورة مع الثبات على سجل مضيء هادئ مشوب بالرمادي، تغلب عليه ألوان متجاورة ضعيفة التباين توقظها نقاط صغيرة زاهية، لإحساس نظيف وشفاف ودافئ ومسترخٍ ومرح. يقوم التكوين على إطار قطري يرتكز فيه الثقل البصري منخفضاً وتوازنه بتوازن غير متماثل كتل نصية مقابلة، ويتساوى الرسم والكتابة تقريباً مع الفراغ في النصف السفلي مع هوامش واضحة من الجوانب كلها من دون أن يلامس شيء الحواف، وهامش شعريّ ضيّق فقط في الجهة اليمنى، بلا أي زخارف في المساحات الفارغة؛ وتستقر في الزاوية العليا اليسرى علامة مفرّغة تُبتكر لكل صورة على حدة، وتحتها عنوان مأخوذ من غرض ملموس أو حركة أو مكان في الصورة، وإلى يمين الموضوع ملاحظة يومية عابرة تخلو من الخواطر، بأي لغة—وبالأحرف الصينية المبسطة عند استعمال الصينية—وبالفرشاة نفسها التي رُسمت بها الأشكال لتشكيل جمالية مفكرة يومية عفوية ومتمهّلة.",
+    "traits": [
+      "أرضية بيضاء دافئة بشبكة نقطية باهتة",
+      "خطوط عريضة مهتزة وتلوين مسطح مزاح",
+      "أشكال مسطحة مختزلة ورموز مرحة",
+      "ألوان متجاورة هادئة ونقاط زاهية",
+      "تكوين قطري وهوامش واضحة",
+      "علامة مفرّغة وملاحظات بالفرشاة نفسها"
+    ],
+    "good": [
+      "لقطات يومية فيها بضعة أغراض أو حركة بسيطة: صينية إفطار على طاولة، عيدان تلتقط المعكرونة من وعاء، يدان تحملان كيساً شبكياً بالخضار",
+      "صور أشخاص وحيوانات أليفة بهيئة مسترخية ونباتات أو أغراض مألوفة: شخص مبتسم يحمل أصيص نبات، قطة سوداء على بطانية، كلب يستريح على العشب",
+      "أشياء منزلية ونباتات وتفاصيل شارع واضحة الشكل: نبتة في إبريق مزهر، دراجة بجانب جدار حجري، خبز وقهوة عند النافذة",
+      "مشاهد خارجية ورحلات بإضاءة ناعمة وعناصر ملموسة: أغصان مزهرة، أبقار تستريح في مرج جبلي قرب كوخ، زاوية شارع هادئة"
+    ],
+    "poor": [
+      "المشاهد المزدحمة بالتفاصيل الدقيقة أو الحشود الكثيفة التي تفقد جاذبيتها عند اختزالها إلى أشكال مسطحة مختزلة ورموز",
+      "طلب خلفية داكنة ثقيلة أو تظليل واقعي مجسّم أو ألوان شديدة التباين، إذ يبقى النصف السفلي على ورق نقطي دافئ وبألوان مضيئة هادئة",
+      "طلب خطوط متجهية مستقيمة منتظمة أو تلوين محكم بلا فراغ أو امتداد حتى الحواف بلا هوامش أو إضافة زخارف في الفراغ",
+      "طلب خطوط مطبعية منتظمة أو خواطر إنشائية في الملاحظات أو أحرف صينية تقليدية عند استعمال الصينية"
+    ]
+  }
+}
